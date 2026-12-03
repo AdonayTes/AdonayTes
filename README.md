@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Adonay Teshome - Full-Stack Developer" width="100%" />
+<img src="dist/header.svg" alt="Adonay Teshome - Full-Stack Developer" width="100%" />
 
 <br/>
 
